@@ -3,7 +3,7 @@
 </p>
 
 <h1>Network File Sharing and User Permissions</h1>
-In this tutorial, we will experiment with Network Security Groups. 
+In this tutorial, we will experiment with Shared Folder Permissions. 
 <br />
 
 <h2>Environments and Technologies Used</h2>
