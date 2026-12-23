@@ -8,7 +8,7 @@ In this tutorial, we will experiment with Shared Folder Permissions.
 
 <h2>Environments and Technologies Used</h2>
 
-- Microsoft Azure (Virtual Machines/Domain Controller/Client Machine)
+- Virtual Box (Virtual Machines/Domain Controller/Client Machine)
 - Remote Desktop
 - Shared Network Files
 
